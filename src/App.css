@@ -1,0 +1,48 @@
+:root{
+    --background-color:  #111111;
+    --card-color: #1C1C1C;
+    --border: #333333;
+    --text-color: #F5F5F5;
+}
+
+body{
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.border-main{
+    border: 1px solid var(--border);
+}
+
+.bg-main{
+    background-color: var(--background-color);
+}
+
+.border-right{
+    border-right: 1px solid var(--border);
+}
+
+.card{
+    background-color: var(--card-color);
+    transition: all .2s;
+}
+
+.button{
+    padding: 10px;
+    transition: all .2s;
+}
+
+.button:hover{
+    color:#111111;
+    cursor: pointer;
+    background-color: #F5F5F5;
+}
+
+.card:hover{
+    background-color: #1c1c1c7f;
+}
+
+.logo{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;    
+}

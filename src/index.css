@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-accent-yellow: #F5C542;
+  --color-accent-orange: #FF8C42;
+  --color-positive: #22C55E;
+  --color-negative: #EF4444;
+  --color-secondary: #A1A1AA;
+  --color-card: #1C1C1C;
+}
